@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sonu Kumar - Data Analyst, Web Developer and Technical Support Portfolio">
+  <title>Sonu Kumar | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="cursor-glow"></div>
+  <div class="progress-bar"></div>
+
+  <header class="navbar">
+    <a class="logo" href="#home">SK<span>.</span></a>
+    <nav id="nav">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme-btn" id="themeBtn" aria-label="Toggle theme">☾</button>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+  </header>
+
+  <main>
+    <section id="home" class="hero section">
+      <div class="hero-content reveal">
+        <p class="eyebrow">HELLO, I'M</p>
+        <h1>Sonu <span>Kumar</span></h1>
+        <h2>I build <span id="typing"></span><b>|</b></h2>
+        <p class="hero-text">
+          BCA graduate focused on Data Analytics, Web Development and Technical Support,
+          with a passion for creating useful, responsive and user-friendly solutions.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn primary">View Projects ↗</a>
+          <a href="#contact" class="btn secondary">Contact Me</a>
+        </div>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/sonu-kumar-90307b253/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="mailto:sonukr.techie@gmail.com">Email</a>
+          <a href="tel:+917091505979">Phone</a>
+        </div>
+      </div>
+
+      <div class="hero-card reveal delay">
+        <div class="orbit"></div>
+        <div class="profile-card">
+          <div class="avatar">SK</div>
+          <div>
+            <strong>Sonu Kumar</strong>
+            <small>BCA Graduate</small>
+          </div>
+          <div class="status"><i></i> Open to opportunities</div>
+        </div>
+        <div class="floating-chip chip1">Python</div>
+        <div class="floating-chip chip2">PHP + MySQL</div>
+        <div class="floating-chip chip3">Power BI</div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="section-head reveal">
+        <span>01</span>
+        <div><p class="eyebrow">GET TO KNOW ME</p><h2>About Me</h2></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I am a motivated and detail-oriented BCA graduate with a strong foundation
+            across data analysis, web development and technical support.
+          </p>
+          <p>
+            My work combines analytical thinking with practical development skills.
+            I enjoy cleaning and analyzing data, building dashboards, developing dynamic
+            web applications and troubleshooting technical issues.
+          </p>
+          <div class="facts">
+            <div><b>2022–2025</b><span>BCA</span></div>
+            <div><b>3+</b><span>Core Areas</span></div>
+            <div><b>10+</b><span>Technologies</span></div>
+          </div>
+        </div>
+        <div class="about-panel reveal">
+          <div class="mini-line"><span>01</span><b>Data Analytics</b><em>Excel · SQL · Python · Power BI</em></div>
+          <div class="mini-line"><span>02</span><b>Web Development</b><em>HTML · CSS · JS · PHP · MySQL</em></div>
+          <div class="mini-line"><span>03</span><b>Technical Support</b><em>SQL · Linux · Networking · Troubleshooting</em></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="section-head reveal">
+        <span>02</span>
+        <div><p class="eyebrow">WHAT I WORK WITH</p><h2>Skills</h2></div>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card reveal"><div class="icon">⌘</div><h3>Data Analytics</h3><p>Python, Pandas, NumPy, Matplotlib, SQL, Excel, Power BI</p><div class="tags"><i>Python</i><i>SQL</i><i>Power BI</i><i>Excel</i></div></article>
+        <article class="skill-card reveal"><div class="icon">&lt;/&gt;</div><h3>Web Development</h3><p>Responsive and dynamic web applications with clean interfaces.</p><div class="tags"><i>HTML</i><i>CSS</i><i>JavaScript</i><i>PHP</i><i>MySQL</i></div></article>
+        <article class="skill-card reveal"><div class="icon">⚙</div><h3>Technical Support</h3><p>Troubleshooting, database management, networking fundamentals and documentation.</p><div class="tags"><i>Linux</i><i>SQL</i><i>Networking</i><i>Support</i></div></article>
+        <article class="skill-card reveal"><div class="icon">✦</div><h3>Tools</h3><p>Development and analytics workflow using modern productivity tools.</p><div class="tags"><i>Git</i><i>GitHub</i><i>VS Code</i><i>Jupyter</i><i>XAMPP</i></div></article>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="section-head reveal">
+        <span>03</span>
+        <div><p class="eyebrow">SELECTED WORK</p><h2>Projects</h2></div>
+      </div>
+      <div class="project-grid" id="projectGrid"></div>
+    </section>
+
+    <section id="education" class="section">
+      <div class="section-head reveal">
+        <span>04</span>
+        <div><p class="eyebrow">MY BACKGROUND</p><h2>Education & Certifications</h2></div>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="dot"></div><span>2022 — 2025</span>
+          <h3>Bachelor of Computer Applications (BCA)</h3>
+          <p>CIMAGE College, Patna</p>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="dot"></div><span>2020 — 2022</span>
+          <h3>Intermediate — Science</h3>
+          <p>Amnour Govt Inter College, Amnour, Saran</p>
+        </div>
+      </div>
+      <div class="cert-grid">
+        <div class="cert reveal">Business Analytics with Excel <small>— Simplilearn</small></div>
+        <div class="cert reveal">Python Fundamental <small>— Great Learning</small></div>
+        <div class="cert reveal">Power BI Virtual Case Experience <small>— PwC / Forage</small></div>
+        <div class="cert reveal">Data Analytics Consulting Virtual Case Experience <small>— KPMG / Forage</small></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="contact-box reveal">
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h2>Have an opportunity?</h2>
+        <p>I'm open to opportunities in Data Analytics, Web Development and Technical Support.</p>
+        <div class="contact-links">
+          <a href="mailto:sonukr.techie@gmail.com">sonukr.techie@gmail.com</a>
+          <a href="tel:+917091505979">+91 70915 05979</a>
+          <a href="https://www.linkedin.com/in/sonu-kumar-90307b253/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Sonu Kumar. Built with HTML, CSS & JavaScript.</footer>
+  <button id="topBtn" class="top-btn">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
