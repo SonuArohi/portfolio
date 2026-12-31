@@ -1,13 +1,13 @@
 const projects = [
   {
-    title: "Sales Data Analysis Dashboard",
-    desc: "Cleaned and transformed sales data using Excel and SQL, then created interactive Power BI dashboards to identify sales trends, top-performing products and customer insights.",
-    tech: ["Excel", "SQL", "Power BI"]
+    title: "RS TELECOME (Mobile Shop) – Sales Analysis Dashboard (2021–2024)",
+    desc: "Developed an interactive Power BI dashboard analysing 4 years (2021–2024) of business sales data, covering ₹769M sales, 19K units sold, 4K transactions, with KPI cards and dynamic filters for year-wise, city-wise, payment method, and day-wise performance analysis.",
+    tech: ["Power BI", "Power Query"]
   },
   {
-    title: "School ID Card Management System",
-    desc: "A dynamic web application for managing student ID card records with authentication, CRUD operations, student photo upload and automatic ID generation.",
-    tech: ["PHP", "MySQL", "JavaScript", "CSS"]
+    title: "Dropper's Coffee Shop – Sales & Footfall Analysis Dashboard",
+    desc: "Developed an interactive Excel dashboard analysing key KPIs, including Total Sales, Footfall, Average Bill and Orders per Person, using Pivot Tables, Pivot Charts, Power Query and dynamic slicers to visualize hourly trends, product-wise sales, category distribution, and store, day-wise and month-wise performance.",
+    tech: ["Excel", "Pivot Tables", "Pivot Charts","Power Query"]
   },
   {
     title: "Library Management System",
